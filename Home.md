@@ -1,9 +1,32 @@
-# 13-March-2015
+## 13-March-2015
 
 My first commit is blender-2.73a, which is 226Mb in pure sources! I downloaded the sources from the blender.org page. Next will be fixing compilation on mingw32 and then I will start to remove space-types and other components one by one. After I have removed quite a bit I will clean up the sources for unneeded ones. I'm very curious to find to what extent I can reduce the size of the sources after I'm done. I bet it's under 10Mb.
 
 Blender is a pretty decent application. It's basics were designed over 20 years ago and still it performs like no other open source app I know. The design is so robust that I expect it to last for at least another 20 years...
 
-The first commit (rev 2) took me more than 1 hour to commit! We finally I have the original blender sources in trunk.
+The first commit (**rev 2**) took me more than 1 hour to commit! We finally I have the original blender sources in trunk.
 
-rev 3: this commit was a simple fix for mingw32 compilation. I have added a few defines for some missing functions and added a lib folder with static and dynamic libraries and header files.
+**rev 3** this commit was a simple fix for mingw32 compilation. I have added a few defines for some missing functions and added a lib folder with static and dynamic libraries and header files.
+
+Blender has a number of space editors:
+ * action
+ * api
+ * buttons
+ * clip
+ * console
+ * file
+ * graph
+ * image
+ * info
+ * logic
+ * nla
+ * node
+ * outliner
+ * script
+ * sequencer
+ * text
+ * time
+ * userpref
+ * view3d`
+
+I will remove now one editor, so I can make a diff and reverse engineer how an editor is coded.
