@@ -25,6 +25,6 @@ Blender has a number of space editors:
  * text
  * time
  * userpref
- * view3d`
+ * view3d
 
 I will remove now one editor (logic), so I can make a diff and reverse engineer how an editor is coded in blender.
