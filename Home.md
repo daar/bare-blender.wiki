@@ -10,8 +10,6 @@ The first commit (**rev 2**) took me more than 1 hour to commit! We finally I ha
 
 Blender has a number of space editors:
  * action
- * api
- * buttons
  * clip
  * console
  * file
@@ -29,4 +27,4 @@ Blender has a number of space editors:
  * userpref
  * view3d`
 
-I will remove now one editor, so I can make a diff and reverse engineer how an editor is coded.
+I will remove now one editor (logic), so I can make a diff and reverse engineer how an editor is coded in blender.
