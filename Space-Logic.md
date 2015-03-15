@@ -2,9 +2,11 @@ The space logic has been removed in **rev 4** This wiki page will try to describ
 
 *source/blender/makesrna/intern/rna_space.c*
 The space_type_items enumeration holds all editor menu items.
+
 	{SPACE_LOGIC, "LOGIC_EDITOR", ICON_LOGIC, "Logic Editor", "Game logic editing"}
 
 You can also add a separator by adding an empty entry to the enum as seen here;
+
 	{0, "", ICON_NONE, NULL, NULL}
 
 
