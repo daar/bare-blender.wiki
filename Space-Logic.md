@@ -1,6 +1,6 @@
 The space logic has been removed in **rev 4** This wiki page will try to describe how the space logic is tied to blender itself and how it interacts.
 
-***source/blender/makesrna/intern/rna_space.c & source/blender/blenloader/intern/writefile.c*** 
+***source/blender/makesrna/intern/rna_space.c*** 
 
 The space_type_items enumeration holds all editor menu items.
 
@@ -11,7 +11,7 @@ You can also add a separator by adding an empty entry to the enum as seen here;
 	{0, "", ICON_NONE, NULL, NULL}
 
 
-***source/blender/blenloader/intern/readfile.c***
+***source/blender/blenloader/intern/readfile.c & source/blender/blenloader/intern/writefile.c***
 
 The code in readfile is used to set some specific settings on reading of a specific version in the blender file. This makes the blender format forward and backward compatible.
 
