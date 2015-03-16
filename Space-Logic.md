@@ -1,6 +1,6 @@
 The space logic has been removed in **rev 4** This wiki page will try to describe how the space logic is tied to blender itself and how it interacts.
 
-***source/blender/makesrna/intern/rna_space.c***
+***source/blender/makesrna/intern/rna_space.c & source/blender/blenloader/intern/writefile.c*** 
 
 The space_type_items enumeration holds all editor menu items.
 
