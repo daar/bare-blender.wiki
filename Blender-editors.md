@@ -5,7 +5,7 @@ w = working
 n = next
 
 | Status        | Name          | Description           |
-| ------------- |:-------------:| ---------------------:|
+| :------------ |:--------------| :---------------------|
 | n             | action        | Dopesheet             |
 |               | clip          | Movie Clip Editor     |
 |               | console       | Python Console        |
