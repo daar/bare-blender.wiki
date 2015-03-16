@@ -11,6 +11,11 @@ You can also add a separator by adding an empty entry to the enum as seen here;
 	{0, "", ICON_NONE, NULL, NULL}
 
 
+***source/blender/blenloader/intern/readfile.c***
+
+The code in readfile is used to set some specific settings on reading of a specific version in the blender file. This makes the blender format forward and backward compatible.
+
+
 Below is the diff that belongs to **rev 4**. 
 
 	Index: source/blender/blenkernel/BKE_context.h
