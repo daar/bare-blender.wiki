@@ -8,23 +8,4 @@ The first commit (**rev 2**) took me more than 1 hour to commit! We finally I ha
 
 **rev 3** this commit was a simple fix for mingw32 compilation. I have added a few defines for some missing functions and added a lib folder with static and dynamic libraries and header files.
 
-Blender has a number of space editors:
- * action
- * clip
- * console
- * file
- * graph
- * image
- * info
- * logic
- * nla
- * node
- * outliner
- * script
- * sequencer
- * text
- * time
- * userpref
- * view3d
-
-I will remove now one editor (logic), so I can make a diff and reverse engineer how an editor is coded in blender.
+Blender has a number of space editors, which are pieces of code that take care of the user interaction . See [[Blender editors]]. I will remove now one editor (logic), so I can make a diff and reverse engineer how an editor is coded in blender. On the page called [[Space Logic]] you will find the diff and I will try to document the function of each part of the code.
