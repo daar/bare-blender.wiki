@@ -8,4 +8,7 @@ The first commit (**rev 2**) took me more than 1 hour to commit! We finally I ha
 
 **rev 3** this commit was a simple fix for mingw32 compilation. I have added a few defines for some missing functions and added a lib folder with static and dynamic libraries and header files.
 
-Blender has a number of space editors, which are pieces of code that take care of the user interaction . See [[Blender editors]]. I will remove now one editor (logic), so I can make a diff and reverse engineer how an editor is coded in blender. On the page called [[Space Logic]] you will find the diff and I will try to document the function of each part of the code.
+Blender has a number of space editors, which are pieces of code that take care of the user interaction . See [[Blender space editors]]. I will remove now one editor (logic), so I can make a diff and reverse engineer how an editor is coded in blender. On the page called [[Space Logic]] you will find the diff and I will try to document the function of each part of the code.
+
+## 16-March-2015
+Committed **rev 5** where I removed the NLA space editor. This editor is also tied closedly to the action (dopesheet) editor so I had to comment some code there as well. This will be undone after I take the action editor offline.
