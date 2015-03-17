@@ -15,8 +15,8 @@ n = next
 |               | graph         | Graph Editor          |
 |               | image         | UV/Image Editor       |
 |               | info          | Info                  |
-| d             | logic         | Logic Editor          |
-| w             | nla           | NLA Editor            |
+| rev 4         | logic         | Logic Editor          |
+| rev 5         | nla           | NLA Editor            |
 |               | node          | Node Editor           |
 |               | outliner      | Outliner              |
 |               | script        |                       |
