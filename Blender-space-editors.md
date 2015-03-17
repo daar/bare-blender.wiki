@@ -4,7 +4,7 @@ w = working on it
 
 | Status        | Name          | Description           |
 | :------------ |:--------------| :---------------------|
-| w             | action        | Dopesheet             |
+| [rev 6](https://github.com/daar/bare-blender/commit/d993737ce27db6d0fd20a7dda467914fa5f9f277)             | action        | Dopesheet             |
 |               | clip          | Movie Clip Editor     |
 | keep          | console       | Python Console        |
 | keep          | file          | File Browser          |
