@@ -6,18 +6,18 @@ w = working on it
 | :------------ |:--------------| :---------------------|
 | w             | action        | Dopesheet             |
 |               | clip          | Movie Clip Editor     |
-|               | console       | Python Console        |
-|               | file          | File Browser          |
+| keep          | console       | Python Console        |
+| keep          | file          | File Browser          |
 |               | graph         | Graph Editor          |
 |               | image         | UV/Image Editor       |
-|               | info          | Info                  |
+| keep          | info          | Info                  |
 | [rev 4](https://github.com/daar/bare-blender/commit/9bb8e7ad5fb826584273d46cbf05fde646f907b8)         | logic         | Logic Editor          |
 | [rev 5] (https://github.com/daar/bare-blender/commit/c5b008d796f5e0404f8bd186e025f208bebb816e)         | nla           | NLA Editor            |
 |               | node          | Node Editor           |
 |               | outliner      | Outliner              |
 |               | script        |                       |
 |               | sequencer     | Video Sequence Editor |
-|               | text          | Text Editor           |
+| keep          | text          | Text Editor           |
 |               | time          | Timeline              |
-|               | userpref      | User preferences      |
+| keep          | userpref      | User preferences      |
 |               | view3d        | 3D View               |
