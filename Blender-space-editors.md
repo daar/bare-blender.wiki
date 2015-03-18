@@ -18,6 +18,6 @@ w = working on it
 |               | script        |                       |
 |               | sequencer     | Video Sequence Editor |
 | keep          | text          | Text Editor           |
-|               | time          | Timeline              |
+| [rev 7] (https://github.com/daar/bare-blender/commit/7633d9b82728ead89b5aa1c8c92c163de3489803)              | time          | Timeline              |
 | keep          | userpref      | User preferences      |
 |               | view3d        | 3D View               |
