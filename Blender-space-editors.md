@@ -8,7 +8,7 @@ w = working on it
 |               | clip          | Movie Clip Editor     |
 | keep          | console       | Python Console        |
 | keep          | file          | File Browser          |
-|               | graph         | Graph Editor          |
+| [rev 10](https://github.com/daar/bare-blender/commit/050912d66dc057c6394f27c43c6894eac4690bf3)              | graph         | Graph Editor          |
 |               | image         | UV/Image Editor       |
 | keep          | info          | Info                  |
 | [rev 4](https://github.com/daar/bare-blender/commit/9bb8e7ad5fb826584273d46cbf05fde646f907b8)         | logic         | Logic Editor          |
